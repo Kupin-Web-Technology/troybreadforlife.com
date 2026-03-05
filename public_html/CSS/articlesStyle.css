@@ -1,0 +1,45 @@
+#cite {
+    font-weight: 3px;
+}
+
+.headlinerTxt {
+    font-weight: 20px;
+    align-self: center;
+}
+
+.article {
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding-left: 2%;
+    padding-right: 2%;
+    border-radius: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.articleTxt {
+    text-align: left;
+    font-size: 18px;
+}
+
+#troyTxt {
+    text-align: right;
+}
+
+.imgAndCaption {
+    margin: 5px;
+    text-align: center;
+}
+
+.articleImg {
+    margin: 5px;
+    border: solid black 2px;
+}
+
+.imgCaption {
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 25%;
+    margin-right: 25%;
+}
